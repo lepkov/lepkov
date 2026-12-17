@@ -16,6 +16,10 @@ engineering control**: code review, CI gates, linting and secret scanning stay m
 - **CI/CD standardization** — deploy time 90 → 50 minutes (−44%), −30% CI cost, 1,500+ lines of duplicated pipeline code removed across 20+ repositories
 - **Developer onboarding 8× faster** — containerized local dev stack (Docker Compose + GitHub Codespaces) as a paved path
 
+## Open source
+
+- **9 merged PRs** to [OmniRoute](https://github.com/cheaper-inference/OmniRoute) (AI gateway) — translator, SSE/stream recovery, combo routing and provider fixes; several more PRs open upstream in OmniRoute and [hermes-agent](https://github.com/NousResearch/hermes-agent)
+
 ## Featured projects
 
 - [**ThermalMonitor**](https://github.com/lepkov/ThermalMonitor) — vibecoded Windows hardware monitor (PowerShell + LibreHardwareMonitor) with Telegram alerts, JSON-schema config, PSScriptAnalyzer linting and secret-free `.env.example` config
