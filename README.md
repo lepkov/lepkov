@@ -23,6 +23,7 @@ engineering control**: code review, CI gates, linting and secret scanning stay m
 ## Featured projects
 
 - [**ThermalMonitor**](https://github.com/lepkov/ThermalMonitor) — vibecoded Windows hardware monitor (PowerShell + LibreHardwareMonitor) with Telegram alerts, JSON-schema config, PSScriptAnalyzer linting and secret-free `.env.example` config
+- [**eks-github-runners-infra**](https://github.com/lepkov/eks-github-runners-infra) — AWS CDK (TypeScript) reference infrastructure: private EKS with GitHub Actions self-hosted runners (ARC), Healenium/Selenium Grid, Aurora PostgreSQL, Argo CD GitOps, Kyverno/Istio/Kubecost behind feature flags, every version pinned
 - [**TerraformLabs**](https://github.com/lepkov/TerraformLabs) — step-by-step AWS/Terraform labs: setup → networking/VPC → EC2 & SSH
 - [**linux_scripts**](https://github.com/lepkov/linux_scripts) — daily-driver Linux administration and automation scripts
 - [**windows_scripts**](https://github.com/lepkov/windows_scripts) — PowerShell administration and automation scripts
