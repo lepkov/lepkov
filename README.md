@@ -4,8 +4,11 @@
 
 10+ years in IT infrastructure, 5+ in cloud-native DevOps and platform engineering on AWS and GCP.
 I build internal developer platforms, IaC and CI/CD that cut deploy time and cloud cost —
-and I practice AI-assisted engineering (Cursor, GitHub Copilot, MCP) **without giving up
-engineering control**: code review, CI gates, linting and secret scanning stay mandatory.
+and I run multi-agent AI engineering workflows — a Multica orchestrator dispatching
+Hermes, Claude Code, Codex and Antigravity agents on GPT, Claude, DeepSeek and Gemini
+models (model-routed via OmniRoute/MCP) — **without giving up engineering control**:
+agents draft in isolated branches/worktrees, and code review, CI gates, linting,
+secret scanning and human merge approval stay mandatory.
 
 ## Selected results
 
@@ -19,6 +22,10 @@ engineering control**: code review, CI gates, linting and secret scanning stay m
 ## Open source
 
 - **9 merged PRs** to [OmniRoute](https://github.com/cheaper-inference/OmniRoute) (AI gateway) — translator, SSE/stream recovery, combo routing and provider fixes; several more PRs open upstream in OmniRoute and [hermes-agent](https://github.com/NousResearch/hermes-agent)
+
+## Multi-agent workflow
+
+My daily development runs as a small agent fleet under human control: Multica orchestrates tasks across Hermes, Claude Code, Codex and Antigravity agents — research and implementation are separate stages (Kanban DAG: research first, then implementation), each agent works on its own branch/worktree and routes model calls (GPT, Claude, DeepSeek, Gemini) through OmniRoute/MCP. Nothing merges itself into main: lint, tests, secret scanning (gitleaks) and my review gate every change — the same discipline I apply to production IaC.
 
 ## Featured projects
 
@@ -38,7 +45,7 @@ engineering control**: code review, CI gates, linting and secret scanning stay m
 | CI/CD & DevSecOps | GitHub Actions (reusable/composite), GitLab CI/CD (parent/child), SonarQube, Snyk, OPA, Kyverno |
 | Observability & SRE | Grafana as Code, Prometheus, VictoriaMetrics, Loki, Tempo, OpenTelemetry, Grafana Alloy/Faro, Datadog |
 | Security & edge | Cloudflare/AWS WAF, L7 DDoS protection, OWASP Top 10, IAM least privilege, TLS/HSTS, VPC, Route 53 |
-| AI-assisted engineering | Cursor, GitHub Copilot, MCP servers (GitLab, GCP, Cloudflare, Grafana, Jira) — with review and CI gates |
+| Multi-agent AI engineering | Multica orchestration of Hermes, Claude Code, Codex, Antigravity agents; model routing via OmniRoute + MCP servers (GitLab, GCP, Cloudflare, Grafana, Jira); GPT, Claude, DeepSeek, Gemini models — with human review and CI gates |
 
 ## Certifications
 
